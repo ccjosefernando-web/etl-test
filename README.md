@@ -8,7 +8,6 @@ curated (Parquet particionado) simulando un flujo S3 → Redshift.
 
 ## Requisitos previos
 
-- macOS / Linux
 - Python 3.11+
 - Git
 
@@ -131,9 +130,6 @@ load_dotenv()
 
 ---
 
-## Tiempo invertido
-
-Aproximadamente **6 horas**.
 
 ## Supuestos y limitaciones
 
