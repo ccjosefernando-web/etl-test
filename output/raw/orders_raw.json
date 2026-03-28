@@ -1,0 +1,157 @@
+[
+  {
+    "order_id": "o_1001",
+    "user_id": "u_1",
+    "amount": 125.5,
+    "currency": "USD",
+    "created_at": "2025-08-20T15:23:10Z",
+    "items": [
+      {
+        "sku": "p_1",
+        "qty": 2,
+        "price": 60.0
+      },
+      {
+        "sku": "p_2",
+        "qty": 1,
+        "price": 5.5
+      }
+    ],
+    "metadata": {
+      "source": "api",
+      "promo": null
+    }
+  },
+  {
+    "order_id": "o_1002",
+    "user_id": "u_2",
+    "amount": 200.0,
+    "currency": "USD",
+    "created_at": "2025-08-21T09:10:00Z",
+    "items": [
+      {
+        "sku": "p_3",
+        "qty": 4,
+        "price": 50.0
+      }
+    ],
+    "metadata": {
+      "source": "web",
+      "promo": "SUMMER10"
+    }
+  },
+  {
+    "order_id": "o_1003",
+    "user_id": "u_3",
+    "amount": 80.0,
+    "currency": "USD",
+    "created_at": "2025-08-21T11:45:00Z",
+    "items": [
+      {
+        "sku": "p_1",
+        "qty": 1,
+        "price": 60.0
+      },
+      {
+        "sku": "p_4",
+        "qty": 2,
+        "price": 10.0
+      }
+    ],
+    "metadata": null
+  },
+  {
+    "order_id": "o_1004",
+    "user_id": "u_4",
+    "amount": 45.0,
+    "currency": "USD",
+    "created_at": "2025-08-22T08:00:00Z",
+    "items": [
+      {
+        "sku": "p_2",
+        "qty": 3,
+        "price": 15.0
+      }
+    ],
+    "metadata": {
+      "source": "mobile",
+      "promo": null
+    }
+  },
+  {
+    "order_id": "o_1005",
+    "user_id": "u_1",
+    "amount": 320.0,
+    "currency": "USD",
+    "created_at": "2025-08-22T14:30:00Z",
+    "items": [
+      {
+        "sku": "p_3",
+        "qty": 2,
+        "price": 50.0
+      },
+      {
+        "sku": "p_5",
+        "qty": 1,
+        "price": 220.0
+      }
+    ],
+    "metadata": {
+      "source": "api",
+      "promo": "VIP20"
+    }
+  },
+  {
+    "order_id": "o_1001",
+    "user_id": "u_1",
+    "amount": 125.5,
+    "currency": "USD",
+    "created_at": "2025-08-20T15:23:10Z",
+    "items": [
+      {
+        "sku": "p_1",
+        "qty": 2,
+        "price": 60.0
+      },
+      {
+        "sku": "p_2",
+        "qty": 1,
+        "price": 5.5
+      }
+    ],
+    "metadata": {
+      "source": "api",
+      "promo": null
+    }
+  },
+  {
+    "order_id": "o_1006",
+    "user_id": "u_5",
+    "amount": 99.99,
+    "currency": "USD",
+    "created_at": null,
+    "items": [
+      {
+        "sku": "p_4",
+        "qty": 1,
+        "price": 99.99
+      }
+    ],
+    "metadata": {
+      "source": "api",
+      "promo": null
+    }
+  },
+  {
+    "order_id": "o_1007",
+    "user_id": "u_2",
+    "amount": 50.0,
+    "currency": "USD",
+    "created_at": "2025-08-23T10:00:00Z",
+    "items": [],
+    "metadata": {
+      "source": "web",
+      "promo": null
+    }
+  }
+]

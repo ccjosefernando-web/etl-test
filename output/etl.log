@@ -1,0 +1,28 @@
+2026-03-28 12:05:30,461 [INFO] etl_job — ============================================================
+2026-03-28 12:05:30,461 [INFO] etl_job — ETL job started | since=None | api_url=None
+2026-03-28 12:05:30,461 [INFO] etl_job — [EXTRACT] Fetching orders...
+2026-03-28 12:05:30,461 [INFO] src.api_client — Loading orders from file: sample_data/api_orders.json
+2026-03-28 12:05:30,461 [INFO] src.api_client — Loaded 8 records from file
+2026-03-28 12:05:30,461 [INFO] etl_job — [EXTRACT] Loading dimension tables...
+2026-03-28 12:05:30,461 [INFO] src.db — Loading users from sample_data/users.csv
+2026-03-28 12:05:30,471 [INFO] src.db — Loaded 5 users
+2026-03-28 12:05:30,471 [INFO] src.db — Loading products from sample_data/products.csv
+2026-03-28 12:05:30,472 [INFO] src.db — Loaded 5 products
+2026-03-28 12:05:30,472 [INFO] src.db — Raw data saved to output/raw/orders_raw.json (8 records)
+2026-03-28 12:05:30,472 [INFO] etl_job — [TRANSFORM] Normalizing orders...
+2026-03-28 12:05:30,474 [ERROR] src.transforms — Discarding order o_1006: missing created_at
+2026-03-28 12:05:30,474 [WARNING] src.transforms — Order o_1007 has no items — defaulting items_count/total to 0
+2026-03-28 12:05:30,474 [WARNING] src.transforms — Total discarded records (invalid): 1
+2026-03-28 12:05:30,476 [INFO] etl_job — [TRANSFORM] Deduplicating...
+2026-03-28 12:05:30,481 [INFO] src.transforms — Deduplicated 7 → 6 orders (1 dupes removed)
+2026-03-28 12:05:30,481 [INFO] etl_job — [TRANSFORM] Applying incremental filter (since=None)...
+2026-03-28 12:05:30,481 [INFO] etl_job — [TRANSFORM] Validating...
+2026-03-28 12:05:30,482 [INFO] etl_job — [TRANSFORM] Enriching with users...
+2026-03-28 12:05:30,493 [INFO] etl_job — [LOAD] Writing curated Parquet (partitioned by created_date)...
+2026-03-28 12:05:30,494 [INFO] src.db — Writing 4 partitions to output/curated/orders
+2026-03-28 12:05:31,724 [INFO] src.db —   Partition 2025-08-20 → 1 rows → output/curated/orders/created_date=2025-08-20/part-0.parquet
+2026-03-28 12:05:31,727 [INFO] src.db —   Partition 2025-08-21 → 2 rows → output/curated/orders/created_date=2025-08-21/part-0.parquet
+2026-03-28 12:05:31,728 [INFO] src.db —   Partition 2025-08-22 → 2 rows → output/curated/orders/created_date=2025-08-22/part-0.parquet
+2026-03-28 12:05:31,730 [INFO] src.db —   Partition 2025-08-23 → 1 rows → output/curated/orders/created_date=2025-08-23/part-0.parquet
+2026-03-28 12:05:31,730 [INFO] etl_job — ETL job finished successfully in 1.27s | rows_written=6
+2026-03-28 12:05:31,730 [INFO] etl_job — ============================================================
